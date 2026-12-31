@@ -2,6 +2,8 @@
 
 Interfacing the ZedBoard's onboard OLED display from the Zynq Processing System (PS) over AXI, with real-time 5-button navigation via AXI GPIO. Built for ECE 311 using Vivado 2019.1 and Xilinx SDK.
 
+> Full project report (block designs, physical OLED output photo, and utilization summary): [docs/Wolff_ECE311_proj2.pdf](docs/Wolff_ECE311_proj2.pdf)
+
 ## Features
 
 - Drives the ZedBoard PL-connected OLED display via an AXI-wrapped SPI controller IP (`ZedboardOLED_v1_0`).
@@ -21,6 +23,8 @@ Interfacing the ZedBoard's onboard OLED display from the Zynq Processing System 
 │   └── design_1_wrapper.v      # Generated top-level HDL wrapper
 ├── constraints/
 │   └── oled_contrs.xdc         # ZedBoard OLED pin constraints (LVCMOS33)
+├── docs/
+│   └── Wolff_ECE311_proj2.pdf  # Project report with block designs and hardware output
 ├── sw/
 │   └── src/
 │       ├── lscript.ld          # Linker script
