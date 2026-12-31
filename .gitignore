@@ -1,0 +1,42 @@
+# Vivado generated files & caches
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.bin
+*.hdf
+*.xsa
+*.ltx
+*.pb
+*.rpt
+*.rpx
+*.vdi
+*.vds
+*.wdf
+webtalk*
+
+# Vivado SDK / Vitis generated files
+*.sdk/.metadata/
+*.sdk/RemoteSystemsTempFiles/
+*.sdk/webtalk/
+*.sdk/*_bsp/
+*.sdk/*_hw_platform_*/
+Debug/
+Release/
+*.elf
+*.o
+*.d
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*~
+*.swp
